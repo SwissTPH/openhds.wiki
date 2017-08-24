@@ -17,11 +17,13 @@ The information in the OpenHDS comes in 3 main flavours.
 3. **Update** data: records of events that change the census data over time.
 
 The **Census Entities** are Location, Individual, and SocialGroup.
-•	**Locations **are particular points of interest within the study area. Locations are the leaf nodes on the hierarchy described above; there is nothing below them because they are most atomic geographical denomination. Examples of Locations could be buildings and houses.
-•	**Individuals ** are the people within the area of study, i.e. the population. Since the OpenHDS is primarily focused on demographic information, many of the other entities and events within the system are dependent on individuals.
-•	**SocialGroups ** are the societal or cultural organizations that the people in the area of study are a part of. Examples of SocialGroups are church groups, families, book clubs, etc.
+* **Locations** are particular points of interest within the study area. Locations are the leaf nodes on the hierarchy described above; there is nothing below them because they are most atomic geographical denomination. Examples of Locations could be buildings and houses.
+* **Individuals** are the people within the area of study, i.e. the population. Since the OpenHDS is primarily focused on demographic information, many of the other entities and events within the system are dependent on individuals.
+* **SocialGroups** are the societal or cultural organizations that the people in the area of study are a part of. Examples of SocialGroups are church groups, families, book clubs, etc.
+
 The **Relation Entities** are Membership, Relationship, and Residency.
-•	**Memberships **are what tie an Individual and a SocialGroup together; a Membership is made for every SocialGroup a person a part of. An example of a Membership is being a member of a particular family.
+
+* **Memberships** are what tie an Individual and a SocialGroup together; a Membership is made for every SocialGroup a person a part of. An example of a Membership is being a member of a particular family.
 •	**Relationships **are what tie two Individuals together; a Relationship can be made for each way an individual is related to anyone else. An example of a Relationship is being the son of someone, being the pastor of someone, or being someone’s lawyer.
 •	**Residencies ** are what tie Locations and Individuals together; a Residency is made for each Location an Individual is a resident at. An example of a Residency is being a resident at your house (a Location) and perhaps your parent's house (A different Location).
 The act of visiting the population is modeled explicitly within the OpenHDS with an entity called a **Visit**. All of the Update event entities are dependent on a Visit. However, a FieldWorker can resurvey a group within the study area and create a visit, but find that nothing has changed thus leaving the visit empty.
