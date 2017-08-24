@@ -10,9 +10,9 @@ The OpenHDS is a system that relies on data being collected in an area of study.
 The LocationHierarchy provides a logical and efficient means of navigating through the tremendous amount of data that can be collected during a project's lifetime. A FieldWorker is generally representative of the interviewer who is physically traveling from location to location within the hierarchy and collecting the demographic information.
 Now that the study area is broken down logically into a hierarchy within the OpenHDS the demographic data has a geographical context as well as 'collector' as represented by the FieldWorker. Every piece of information within the OpenHDS is tied in some way to the hierarchy, just as a population and its changes over time are tied to their geographical location.
 The information in the OpenHDS comes in 3 main flavours.
-1.	**Census **data: people, the places they live and the groups they belong to.
-2.	**Relation **data: information about how people are related to one another, members of groups, or resident at a location.
-3.	**Update **data: records of events that change the census data over time.
+1.	**Census ** data: people, the places they live and the groups they belong to.
+2.	**Relation ** data: information about how people are related to one another, members of groups, or resident at a location.
+3.	**Update ** data: records of events that change the census data over time.
 The **Census Entities** are Location, Individual, and SocialGroup.
 •	**Locations **are particular points of interest within the study area. Locations are the leaf nodes on the hierarchy described above; there is nothing below them because they are most atomic geographical denomination. Examples of Locations could be buildings and houses.
 •	**Individuals **are the people within the area of study, i.e. the population. Since the OpenHDS is primarily focused on demographic information, many of the other entities and events within the system are dependent on individuals.
