@@ -32,8 +32,8 @@ The act of visiting the population is modeled explicitly within the OpenHDS with
 Collecting information about the who and what within an area of study is powerful, but no population is static, things change over time. The OpenHDS provides functionality to capture these changes via a well-defined set of what it calls Update Evententities. Specifically, the OpenHDS is concerned with the coming and going of Individuals to and from the area of study. In general this is only possible by one of the three ways shown in Figure 1: an Individual migrates in or out of the area of study, an Individual is born into the area of study, or an Individual dies while in the area of study. The OpenHDS models these three events in more detail than what is shown in the diagrams and is explained below.
 * An **InMigration** is the migration of an Individual into the area of study. This can come in two flavours: Internal or External.
 
-        * An **_Internal InMigration_** is when an Individual migrates from one place within the study area to another place still in the study area.
-        - An _External InMigration_ is when an Individual comes from outside of the area of study and migrates to a location within it.
+  * An _Internal InMigration_ is when an Individual migrates from one place within the study area to another place still in the study area.
+  * An _External InMigration_ is when an Individual comes from outside of the area of study and migrates to a location within it.
 
 * An **OutMigration** is the migration of an Individual to outside of the area of study.
 Examples of migrations in general would be an individual who accepts a new job outside of the area of study and moves to be closer to it, an individual marries another individual and moves from one place to another within the study area, etc.
