@@ -1,8 +1,8 @@
- The Open Health and Demographic System (OpenHDS)
+#  **The Open Health and Demographic System (OpenHDS)**
 The OpenHDS maintains a consistent record of significant demographic events that occur to a population in a fixed geographic region, generate up to date registration books, and compute basic demographic rates (births/age, deaths, etc). OpenHDS also provides a mobile component where data entry can be performed while in the field.
  It provides an intuitive and easy way to record populations and their changes over time. 
 The OpenHDS logically breaks down the geography of an area of study and captures the major demographic events within it. 
-The Hierarchy
+## The **Hierarchy**
 The first thing to understand is the way the OpenHDS represents the area of study for a project. For every geographical location there exists some way to represent that location hierarchically.
 The regions, districts, prefectures, cities, etc that comprise the area of study are each represented in the OpenHDS by an entity called LocationHierarchy. There is one Root LocationHierarchy that represents the largest geographical denomination for the area of study. Underneath the Root is a LocationHierarchy for every other geographical denomination, each of which points to their ‘parent’ which forms a tree-like structure that represents the entire area of study. 
 The benefit of organizing a study area into a hierarchy of locations is easier to understand once the concept of the FieldWorker is understood.
