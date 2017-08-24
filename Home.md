@@ -13,8 +13,9 @@ Now that the study area is broken down logically into a hierarchy within the Ope
 The information in the OpenHDS comes in 3 main flavours.
 
 1. **Census** data: people, the places they live and the groups they belong to.
-2. **Relation ** data: information about how people are related to one another, members of groups, or resident at a location.
-3.	**Update ** data: records of events that change the census data over time.
+2. **Relation** data: information about how people are related to one another, members of groups, or resident at a location.
+3. **Update** data: records of events that change the census data over time.
+
 The **Census Entities** are Location, Individual, and SocialGroup.
 •	**Locations **are particular points of interest within the study area. Locations are the leaf nodes on the hierarchy described above; there is nothing below them because they are most atomic geographical denomination. Examples of Locations could be buildings and houses.
 •	**Individuals ** are the people within the area of study, i.e. the population. Since the OpenHDS is primarily focused on demographic information, many of the other entities and events within the system are dependent on individuals.
